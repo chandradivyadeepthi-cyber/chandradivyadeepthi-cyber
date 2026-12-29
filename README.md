@@ -1,152 +1,210 @@
 
-<!-- =============== HERO SECTION =============== -->
+<!-- ================= HERO SECTION ================= -->
 
 <div align="center">
 
-# 👋 Hey there! I'm Divya Deepthi Chandra
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=DIVYA%20DEEPTHI%20CHANDRA&fontSize=35&fontColor=ffffff&fontAlignY=38&desc=Python%20Developer%20%7C%20Data%20Analytics%20Enthusiast&descSize=16&descAlignY=60" width="100%"/>
 
-### 💻 Python Developer | 📊 Data Analytics Enthusiast
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Building+Ideas+Into+Applications;Exploring+Python+%26+Data+Analytics;Learning+%7C+Building+%7C+Growing" />
 
-**Building practical solutions through code, data and curiosity.**
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Python+Developer+in+Progress;SQL+%7C+MySQL+%7C+Data+Analytics;Turning+Ideas+Into+Working+Projects;Always+Learning.+Always+Building." alt="Typing SVG" />
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chandradivyadeepthi-cyber)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/divya-deepthi-chandra)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chandradivyadeepthi@gmail.com)
+<p>
+  <a href="https://github.com/chandradivyadeepthi-cyber">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="www.linkedin.com/in/divya-deepthi-chandra">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:chandradivyadeepthi@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
 
 </div>
 
 ---
 
-<!-- =============== ABOUT ME =============== -->
+<!-- ================= ABOUT ME ================= -->
 
-## 🚀 About Me
+## ✨ ABOUT ME
 
-```python
-class Developer:
+<div align="center">
 
-    def __init__(self):
-        self.name = "Divya Deepthi Chandra"
-        self.education = "BCA Graduate | 2026"
-        self.role = ["Python Developer", "Data Analyst"]
-        self.languages = ["Python", "SQL"]
-        self.database = ["MySQL"]
-        self.interests = [
-            "Software Development",
-            "Data Analytics",
-            "Problem Solving"
-        ]
+### BUILD. ANALYZE. INNOVATE.
 
-    def current_goal(self):
-        return "Build impactful projects and grow as a developer."
-```
+**Aspiring Python Developer | Data Analytics Enthusiast**
 
-- 🎓 BCA Graduate (2026).
-- 🐍 Interested in Python development and software engineering.
-- 📊 Exploring data analytics and extracting insights from data.
-- 🗄️ Working with SQL and MySQL databases.
-- 💡 Enjoy building practical projects and solving problems.
-- 🎯 Looking for entry-level opportunities in IT and software development.
+</div>
+
+🎓 BCA Graduate (2026), passionate about technology and continuous learning.
+
+💻 Interested in developing practical applications using Python.
+
+📊 Exploring Data Analytics to transform raw data into meaningful insights.
+
+🗄️ Working with SQL and MySQL for database management and querying.
+
+🧩 Enjoy solving problems, building projects and exploring new technologies.
+
+🌱 Currently strengthening my skills in Python, SQL, Pandas, NumPy and Data Analytics.
+
+🎯 **Career Goal:** To grow as a technology professional and contribute to impactful software and data-driven solutions.
 
 ---
 
-## 🛠️ Tech Stack
+<!-- ================= TECH STACK ================= -->
 
-### Programming & Database
+## 🛠️ TECH STACK & TOOLS
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,mysql" />
-</p>
+<div align="center">
 
-### Data Analytics
+### Programming Languages
 
-<p>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-<img src="https://img.shields.io/badge/Data%20Analytics-6C63FF?style=for-the-badge" />
-</p>
+<img src="https://skillicons.dev/icons?i=python" height="55"/>
 
-### Tools & Technologies
+### Database & Data Analytics
 
-<p>
-<img src="https://skillicons.dev/icons?i=vscode,git,github" />
-</p>
+<img src="https://skillicons.dev/icons?i=mysql" height="55"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+
+### Libraries & Learning
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=vscode,git,github" height="55"/>
+
+</div>
 
 ---
 
-## 💼 Featured Projects
+<!-- ================= PROJECTS ================= -->
 
-### 🔐 01. Digital Evidence Locker
+## 🚀 FEATURED PROJECTS
 
-**Python | MySQL**
+<div align="center">
 
-A database-driven application designed to manage digital evidence securely.
+### 🔐 DIGITAL EVIDENCE LOCKER
 
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+
+</div>
+
+A Python and MySQL-based application designed to organize and manage digital evidence records.
+
+**Key Features:**
 - Case, evidence and officer management.
 - Admin and Officer role-based access.
 - Evidence lifecycle tracking.
-- Organized digital evidence records.
-
-[![View Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github)](https://github.com/chandradivyadeepthi-cyber/Digital-Evidence-locker)
-
----
-
-### 🏦 02. Bank Management System
-
-**Python | Tkinter | MySQL | JSON**
-
-A desktop-based banking application focused on managing banking operations and customer records.
-
-- Graphical user interface using Tkinter.
-- MySQL database integration.
-- Banking data management.
-- JSON-based data handling.
-
-[![View Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github)](https://github.com/chandradivyadeepthi-cyber/bank-management-system)
-
----
-
-## 📊 GitHub Analytics
+- Structured evidence records and database management.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=chandradivyadeepthi-cyber&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chandradivyadeepthi-cyber&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="95%" src="https://streak-stats.demolab.com?user=chandradivyadeepthi-cyber&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/chandradivyadeepthi-cyber/Digital-Evidence-locker">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00A6ED?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-## 🌱 Currently Learning
+<div align="center">
 
-- Advanced Python Programming
-- SQL Queries and Database Management
-- Data Analysis with Python
-- Pandas and NumPy
-- Data Visualization
+### 🏦 BANK MANAGEMENT SYSTEM
 
----
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tkinter-FFCA28?style=flat-square"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 
-## 🎯 My Developer Philosophy
+</div>
 
-> "Great things are built one line of code at a time."
+A desktop-based banking application developed to manage banking operations and customer records.
 
-I believe in continuous learning, practical implementation and turning challenges into opportunities to grow.
-
----
+**Key Features:**
+- User-friendly GUI using Tkinter.
+- MySQL database integration.
+- Banking operations and record management.
+- JSON-based data handling.
 
 <div align="center">
 
-### 🤝 Let's Connect & Build Something Great!
+<a href="https://github.com/chandradivyadeepthi-cyber/bank-management-system">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00A6ED?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-**Open to Entry-Level Python Developer and Data Analyst Opportunities.**
+</div>
 
-<img src="https://komarev.com/ghpvc/?username=chandradivyadeepthi-cyber&label=Profile%20Views&color=blueviolet&style=flat" />
+---
 
-⭐ Thanks for visiting my profile!
+<!-- ================= CURRENT LEARNING ================= -->
+
+## 🌱 CURRENTLY LEARNING
+
+<div align="center">
+
+| Area | Technologies |
+|:---|:---|
+| Programming | Advanced Python |
+| Database | SQL, MySQL |
+| Data Analysis | Pandas, NumPy |
+| Data Handling | Excel, Data Cleaning |
+| Development | Problem Solving, Git |
+
+</div>
+
+---
+
+<!-- ================= GITHUB STATS ================= -->
+
+## 📊 GITHUB STATISTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=chandradivyadeepthi-cyber&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chandradivyadeepthi-cyber&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/><br/>
+
+<img width="85%" src="https://streak-stats.demolab.com?user=chandradivyadeepthi-cyber&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+<!-- ================= CONNECT ================= -->
+
+## 🤝 LET'S CONNECT
+
+<div align="center">
+
+I'm interested in connecting with developers, recruiters and technology enthusiasts.
+
+Open to **Entry-Level Python Developer, Software Developer and Data Analyst opportunities.**
+
+<br/>
+
+<a href="https://github.com/chandradivyadeepthi-cyber">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=chandradivyadeepthi-cyber&label=PROFILE%20VIEWS&color=blueviolet&style=flat-square"/>
+
+### ✨ "Turning curiosity into code and data into insights."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%"/>
 
 </div>
